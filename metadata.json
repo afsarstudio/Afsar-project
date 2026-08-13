@@ -1,0 +1,6 @@
+{
+  "name": "AFSAR STUDIO",
+  "description": "AFSAR STUDIO creates modern websites, custom business software and digital experiences for modern businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
