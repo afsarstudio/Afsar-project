@@ -60,14 +60,14 @@ export default function ProjectCard({ project, onViewDetails }: ProjectCardProps
       {/* Upper Section */}
       <div>
         {/* Project Thumbnail with Zoom Hover */}
-        <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-gray-900 bg-gray-950">
+        <div className="project-image-container border-b border-gray-900/40 relative">
           <ProjectImage
             projectId={project.id}
             title={project.title}
             type="thumbnail"
             imageUrl={project.thumbnail}
             category={project.category}
-            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+            className="project-image transition-transform duration-500 group-hover:scale-[1.02]"
           />
           
           {/* Category Floating Badge */}

@@ -169,7 +169,7 @@ export default function ProjectDetailPage({ params }: { params: Promise<{ id: st
               type="thumbnail"
               imageUrl={project.thumbnail}
               category={project.category}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-contain"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
           </div>
@@ -329,7 +329,7 @@ export default function ProjectDetailPage({ params }: { params: Promise<{ id: st
               screenshotIndex={activeScreenshot}
               imageUrl={project.screenshots?.[activeScreenshot] || ''}
               category={project.category}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-contain"
             />
             
             {/* Hover Trigger overlay */}
@@ -361,7 +361,7 @@ export default function ProjectDetailPage({ params }: { params: Promise<{ id: st
                   screenshotIndex={idx}
                   imageUrl={project.screenshots?.[idx] || ''}
                   category={project.category}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain"
                 />
               </button>
             ))}
@@ -488,7 +488,7 @@ export default function ProjectDetailPage({ params }: { params: Promise<{ id: st
               screenshotIndex={lightboxIndex}
               imageUrl={project.screenshots?.[lightboxIndex] || ''}
               category={project.category}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-contain"
             />
           </div>
 

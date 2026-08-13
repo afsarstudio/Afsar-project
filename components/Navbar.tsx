@@ -72,14 +72,14 @@ export default function Navbar({ activeSection = 'home', onNavigate, isAdminPage
 
       <div className="w-full max-w-7xl mx-auto px-6 mt-2 flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="group flex items-center space-x-2">
-          <div className="relative w-8 h-8 flex items-center justify-center rounded-lg bg-[#0E1217] border border-white/10 text-[#F5F7FA] font-extrabold text-sm tracking-tighter shadow-md shadow-cyan-500/10 group-hover:border-cyan-500/50 transition-all">
-            <span className="font-mono text-cyan-400">A</span>
-            <div className="absolute inset-0 rounded-lg border border-white/5" />
-          </div>
-          <span className="text-base font-bold tracking-widest text-[#F5F7FA] font-mono group-hover:text-cyan-400 transition-colors">
-            {STUDIO_CONFIG.brandName}
-          </span>
+        <Link href="/" className="group flex items-center">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={STUDIO_CONFIG.logoUrl}
+            alt={STUDIO_CONFIG.brandName}
+            referrerPolicy="no-referrer"
+            className="h-[46px] sm:h-[62px] md:h-[68px] w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+          />
         </Link>
 
         {/* Desktop Nav Items */}

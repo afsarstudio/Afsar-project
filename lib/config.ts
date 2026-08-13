@@ -35,6 +35,7 @@ export const WHATSAPP_NUMBER = "918795171853";
 
 export const STUDIO_CONFIG = {
   brandName: "AFSAR STUDIO",
+  logoUrl: "https://drive.google.com/thumbnail?id=1neOFKEfzO7peWZgYsqB95Q9fLtTgiOJz&sz=w1000",
   tagline: "Digital Experiences for Modern Businesses",
   email: "afsarsdr4@gmail.com",
   whatsappNumber: WHATSAPP_NUMBER, // Central WhatsApp number, easily customizable

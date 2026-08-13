@@ -28,13 +28,14 @@ export default function Footer({ onNavigate, isAdminPage = false }: FooterProps)
         
         {/* Brand Information Column */}
         <div className="md:col-span-4 space-y-6 text-left">
-          <Link href="/" className="group inline-flex items-center space-x-2">
-            <div className="w-7 h-7 flex items-center justify-center rounded bg-cyan-950 border border-cyan-800 text-cyan-400 font-mono font-extrabold text-xs">
-              A
-            </div>
-            <span className="text-sm font-bold tracking-widest text-[#F5F7FA] font-mono group-hover:text-cyan-400 transition-colors uppercase">
-              {STUDIO_CONFIG.brandName}
-            </span>
+          <Link href="/" className="group inline-flex items-center">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={STUDIO_CONFIG.logoUrl}
+              alt={STUDIO_CONFIG.brandName}
+              referrerPolicy="no-referrer"
+              className="h-[48px] w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+            />
           </Link>
           <p className="text-xs sm:text-sm text-[#7E8794] leading-relaxed max-w-sm font-sans">
             We Build Digital Systems That Move Businesses Forward. Specialized business websites, custom inventory ERPs, and localized marketing support.
